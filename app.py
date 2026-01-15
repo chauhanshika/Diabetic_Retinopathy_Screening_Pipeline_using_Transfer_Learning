@@ -8,3 +8,13 @@ st.set_page_config(
 )
 
 st.title("Diabetic Retinopathy Project")
+st.caption("Upload a retinal image to preview basic image details inside the web app.")
+
+st.warning(
+    "This app is for educational project display only. It does not provide a medical diagnosis."
+)
+
+st.info(
+    "This deployment demonstrates the image upload and preprocessing interface for the project."
+)
+
