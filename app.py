@@ -18,3 +18,13 @@ st.info(
     "This deployment demonstrates the image upload and preprocessing interface for the project."
 )
 
+uploaded_file = st.file_uploader(
+    "Upload retinal image",
+    type=["jpg", "jpeg", "png"],
+)
+
+if uploaded_file is None:
+    st.stop()
+
+image = Image.open(uploaded_file)
+image = ImageOps.exif_transpose(image).convert("RGB")
