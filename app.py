@@ -28,3 +28,14 @@ if uploaded_file is None:
 
 image = Image.open(uploaded_file)
 image = ImageOps.exif_transpose(image).convert("RGB")
+
+st.image(image, caption="Uploaded retinal image", use_container_width=True)
+
+width, height = image.size
+brightness = sum(ImageStat.Stat(image).mean) / 3
+
+st.subheader("Image Preview Details")
+st.write(f"Image size: {width} x {height} pixels")
+st.write(f"Average brightness: {brightness:.1f} / 255")
+
+st.success("Image uploaded successfully.")
