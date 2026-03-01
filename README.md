@@ -13,3 +13,7 @@ This project implements and compares several CNN models on a **dataset of 1,500 
 ---
 
 # 📂 Project Structure
+
+```
+Diabetic-Eye-Retinopathy
+│
