@@ -24,3 +24,7 @@ Diabetic-Eye-Retinopathy
 │   ├── b0_8.ipynb
 │   ├── b1.ipynb
 │   ├── b1_2.ipynb
+│   ├── b1_4.ipynb
+│   ├── b1_6.ipynb
+│   ├── b1_8.ipynb
+│   ├── b2.ipynb
