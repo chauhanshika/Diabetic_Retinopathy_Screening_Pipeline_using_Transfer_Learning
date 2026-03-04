@@ -32,3 +32,7 @@ Diabetic-Eye-Retinopathy
 │   ├── b2_4.ipynb
 │   ├── b2_6.ipynb
 │   ├── b2_8.ipynb
+│   └── b3.ipynb
+│
+├── MobileNetV3.ipynb
+├── efficientnetB0.ipynb
