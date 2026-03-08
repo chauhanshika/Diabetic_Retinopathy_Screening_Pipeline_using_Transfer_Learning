@@ -47,3 +47,7 @@ Diabetic-Eye-Retinopathy
 ---
 
 # 🧩 Dataset
+
+- **Size:** 1,500 retinal images  
+- **Classes:** 2 (DR, No DR)
+
