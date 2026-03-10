@@ -55,3 +55,7 @@ Diabetic-Eye-Retinopathy
 
 - Resizing images to match model input shapes
 - Normalization
+- Data augmentation:
+  - Rotation
+  - Flipping
+  - Zoom
