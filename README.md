@@ -51,3 +51,7 @@ Diabetic-Eye-Retinopathy
 - **Size:** 1,500 retinal images  
 - **Classes:** 2 (DR, No DR)
 
+### Preprocessing Steps
+
+- Resizing images to match model input shapes
+- Normalization
