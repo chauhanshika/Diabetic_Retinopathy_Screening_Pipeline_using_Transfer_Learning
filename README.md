@@ -63,3 +63,7 @@ Diabetic-Eye-Retinopathy
 ---
 
 # 📌 Implemented Models
+
+| Model | Key Features | Accuracy Range |
+|------|--------------|---------------|
+| InceptionV3 | Baseline CNN | 72–78% |
