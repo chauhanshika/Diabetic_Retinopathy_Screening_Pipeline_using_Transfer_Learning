@@ -59,3 +59,7 @@ Diabetic-Eye-Retinopathy
   - Rotation
   - Flipping
   - Zoom
+
+---
+
+# 📌 Implemented Models
