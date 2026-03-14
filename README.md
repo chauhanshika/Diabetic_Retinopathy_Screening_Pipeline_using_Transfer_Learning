@@ -71,3 +71,6 @@ Diabetic-Eye-Retinopathy
 | Enhanced InceptionV3 | Advanced training strategies and fine-tuning | 78–83% |
 | ResNet152 + Adam | Deep residual network | 75–82% |
 | ResNet152 + Modified Adam | Optimized Adam variants | 76–83% |
+| ResNet152 + Adamax | Adamax optimizer | 74–81% |
+| ResNet152 + Nadam | Nadam optimizer | 75–84% |
+| ResNet152 + RMSprop | RMSprop optimizer | 73–80% |
