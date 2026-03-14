@@ -67,3 +67,7 @@ Diabetic-Eye-Retinopathy
 | Model | Key Features | Accuracy Range |
 |------|--------------|---------------|
 | InceptionV3 | Baseline CNN | 72–78% |
+| InceptionV3 Variation | Tweaked layers and training | 73–79% |
+| Enhanced InceptionV3 | Advanced training strategies and fine-tuning | 78–83% |
+| ResNet152 + Adam | Deep residual network | 75–82% |
+| ResNet152 + Modified Adam | Optimized Adam variants | 76–83% |
