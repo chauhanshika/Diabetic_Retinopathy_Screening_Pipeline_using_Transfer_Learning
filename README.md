@@ -74,3 +74,7 @@ Diabetic-Eye-Retinopathy
 | ResNet152 + Adamax | Adamax optimizer | 74–81% |
 | ResNet152 + Nadam | Nadam optimizer | 75–84% |
 | ResNet152 + RMSprop | RMSprop optimizer | 73–80% |
+| EfficientNet-B0 | Lightweight and efficient architecture | 70–78% |
+| MobileNetV3 | Mobile-friendly and fast inference | 70–77% |
+
+---
