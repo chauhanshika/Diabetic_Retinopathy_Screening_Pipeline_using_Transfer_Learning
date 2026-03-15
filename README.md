@@ -78,3 +78,7 @@ Diabetic-Eye-Retinopathy
 | MobileNetV3 | Mobile-friendly and fast inference | 70–77% |
 
 ---
+
+# 🛠️ Tech Stack
+
+**Programming Language**
