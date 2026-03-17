@@ -82,3 +82,7 @@ Diabetic-Eye-Retinopathy
 # 🛠️ Tech Stack
 
 **Programming Language**
+
+- Python 🐍
+
+**Deep Learning Framework**
