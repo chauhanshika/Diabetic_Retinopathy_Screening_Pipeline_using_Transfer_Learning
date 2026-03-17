@@ -86,3 +86,7 @@ Diabetic-Eye-Retinopathy
 - Python 🐍
 
 **Deep Learning Framework**
+
+- TensorFlow
+- Keras
+
