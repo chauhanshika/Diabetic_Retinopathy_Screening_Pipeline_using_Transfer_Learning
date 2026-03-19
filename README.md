@@ -90,3 +90,7 @@ Diabetic-Eye-Retinopathy
 - TensorFlow
 - Keras
 
+**Data Processing**
+
+- NumPy
+- Pandas
