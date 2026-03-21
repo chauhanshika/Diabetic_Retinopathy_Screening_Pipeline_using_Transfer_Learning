@@ -101,3 +101,7 @@ Diabetic-Eye-Retinopathy
 - Seaborn
 
 **Model Evaluation**
+
+- Scikit-learn
+
+---
