@@ -105,3 +105,7 @@ Diabetic-Eye-Retinopathy
 - Scikit-learn
 
 ---
+
+# 📊 Performance Metrics
+
+- Accuracy ranges from **70% to 85%** depending on the model and optimizer.
