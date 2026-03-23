@@ -109,3 +109,7 @@ Diabetic-Eye-Retinopathy
 # 📊 Performance Metrics
 
 - Accuracy ranges from **70% to 85%** depending on the model and optimizer.
+- Confusion matrices and classification reports are included in each notebook for detailed analysis.
+
+---
+
