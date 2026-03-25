@@ -117,3 +117,7 @@ Diabetic-Eye-Retinopathy
 
 <p align="center">
   <img width="567" height="490" alt="image" src="https://github.com/user-attachments/assets/273f3958-9c07-4aed-afbb-efdaf9132db9" />
+</p>
+
+---
+
