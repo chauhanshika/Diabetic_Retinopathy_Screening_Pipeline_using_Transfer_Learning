@@ -121,3 +121,6 @@ Diabetic-Eye-Retinopathy
 
 ---
 
+# 🚀 Key Highlights
+
+- Multiple CNN architectures compared for DR detection  
