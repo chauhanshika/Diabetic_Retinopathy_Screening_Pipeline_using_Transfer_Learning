@@ -124,3 +124,7 @@ Diabetic-Eye-Retinopathy
 # 🚀 Key Highlights
 
 - Multiple CNN architectures compared for DR detection  
+- Transfer learning applied on a small dataset to improve results  
+- Optimizer experimentation to find the best training strategy  
+- Modular and reproducible notebooks for easy experimentation  
+
