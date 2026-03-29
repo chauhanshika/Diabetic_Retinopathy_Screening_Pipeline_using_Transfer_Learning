@@ -128,3 +128,7 @@ Diabetic-Eye-Retinopathy
 - Optimizer experimentation to find the best training strategy  
 - Modular and reproducible notebooks for easy experimentation  
 
+---
+
+# 🔗 How to Use
+
