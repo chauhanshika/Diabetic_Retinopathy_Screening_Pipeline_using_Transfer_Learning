@@ -132,3 +132,7 @@ Diabetic-Eye-Retinopathy
 
 # 🔗 How to Use
 
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/gagandeepsingh76/Diabetic-Eye-Retinopathy.git
