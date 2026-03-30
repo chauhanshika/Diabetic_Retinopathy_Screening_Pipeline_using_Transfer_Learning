@@ -136,3 +136,7 @@ Diabetic-Eye-Retinopathy
 
 ```bash
 git clone https://github.com/gagandeepsingh76/Diabetic-Eye-Retinopathy.git
+```
+
+### 2️⃣ Navigate to the Project Folder
+
