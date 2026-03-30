@@ -140,3 +140,7 @@ git clone https://github.com/gagandeepsingh76/Diabetic-Eye-Retinopathy.git
 
 ### 2️⃣ Navigate to the Project Folder
 
+```bash
+cd Diabetic-Eye-Retinopathy
+```
+
