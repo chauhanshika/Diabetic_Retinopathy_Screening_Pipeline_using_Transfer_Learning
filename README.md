@@ -147,3 +147,7 @@ cd Diabetic-Eye-Retinopathy
 ### 3️⃣ Install Required Libraries
 
 ```bash
+pip install -r requirements.txt
+```
+
+### 4️⃣ Run the Notebooks
