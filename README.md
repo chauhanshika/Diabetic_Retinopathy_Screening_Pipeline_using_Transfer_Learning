@@ -144,3 +144,6 @@ git clone https://github.com/gagandeepsingh76/Diabetic-Eye-Retinopathy.git
 cd Diabetic-Eye-Retinopathy
 ```
 
+### 3️⃣ Install Required Libraries
+
+```bash
