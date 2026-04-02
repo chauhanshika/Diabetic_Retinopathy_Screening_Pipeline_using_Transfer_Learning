@@ -151,3 +151,7 @@ pip install -r requirements.txt
 ```
 
 ### 4️⃣ Run the Notebooks
+
+Open the notebooks using **Jupyter Notebook or Google Colab** and run the cells to train or evaluate the models.
+
+---
