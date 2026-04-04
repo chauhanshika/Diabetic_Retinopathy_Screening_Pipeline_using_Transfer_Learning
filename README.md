@@ -163,3 +163,7 @@ Open the notebooks using **Jupyter Notebook or Google Colab** and run the cells 
 Computer Science Student  
 Interested in **Artificial Intelligence, Computer Vision, and Deep Learning**
 
+GitHub:  
+https://github.com/gagandeepsingh76
+
+---
