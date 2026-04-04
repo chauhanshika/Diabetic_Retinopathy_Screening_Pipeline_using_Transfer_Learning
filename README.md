@@ -159,3 +159,7 @@ Open the notebooks using **Jupyter Notebook or Google Colab** and run the cells 
 # 👨‍💻 Author
 
 **Gagandeep Singh**
+
+Computer Science Student  
+Interested in **Artificial Intelligence, Computer Vision, and Deep Learning**
+
